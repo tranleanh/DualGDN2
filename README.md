@@ -1,4 +1,4 @@
-# Unsupervised Image Dehazing with Dual Gated DeltaNet-2 Mixing in Latent Space
+# DualGDN2: Unsupervised Image Dehazing with Dual Gated DeltaNet-2 Mixing in Latent Space
 
 Official inference code and pretrained weights for **DualGDN2**, an unpaired (unsupervised) image dehazing model.
 DualGDN2 uses a convolutional encoder–decoder with a latent bottleneck of six **Dual-GDN2 blocks**. Each block
@@ -94,8 +94,6 @@ If you find this work useful, please cite:
 ```bibtex
 @article{dualgdn2,
   title   = {Unsupervised Image Dehazing with Dual Gated DeltaNet-2 Mixing in Latent Space},
-  author  = {},
-  journal = {},
-  year    = {}
+  author  = {Anh Le Van Quoc, Le-Anh Tran, Nhan Cach Dang}
 }
 ```
